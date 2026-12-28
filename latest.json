@@ -1,7 +1,7 @@
 {
   "package": "office.ai.workspace",
-  "version": "1.1.0",
-  "code": 10100,
-  "sha256": "6b46c6a5fe79c548e31997842f6b183a31aa5ce7a4eab36edcc53a2f15075655",
-  "size": 115484
+  "version": "1.1.1",
+  "code": 10101,
+  "sha256": "affb5f69b5f59c7a4edd0c13a99aa58c67e30a7147d08b27da1246c5407c6adc",
+  "size": 119580
 }

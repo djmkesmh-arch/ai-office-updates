@@ -1,1 +1,5 @@
-# AI Office · Android 1.1.0\n\n通用更新包，仅含空白工作台。已安装用户请使用应用内更新。\n\nAndroid 8.0+ · 10100 · SHA-256 见 latest.json\n
+# AI Office · Android 1.1.1
+
+通用更新包，仅含空白工作台。已安装用户请使用应用内更新。
+
+Android 8.0+ · 10101 · SHA-256 见 latest.json
